@@ -1,37 +1,35 @@
-# Wiki Navigation
+# Wiki navigation
 
-## 📚 Documentation
+## Documentation
 
-- [Home](Home.md) - Main overview and app list
-- [Android Build System](Android-Build-System.md) - Build configuration guide
-- [Build Integration](Build-Integration.md) - ROM integration tutorial
-- [Adding New Apps](Adding-New-Apps.md) - Step-by-step tutorial
+- [Home](Home.md)
+- [Android build system](Android-Build-System.md)
+- [Build integration](Build-Integration.md)
+- [Adding new apps](Adding-New-Apps.md)
 
-## 📱 Apps by Category
+## Packaged
 
-### 🎵 Multimedia
 - [Ambient Music](Ambient-Music.md)
-- [Photo Widget](Photo-Widget.md)
-
-### 💼 Productivity
-- [Fossify Contacts](Fossify-Contacts.md)
 - [CalculatorYou](CalculatorYou.md)
-
-### 🔧 System Tools
-- [System Athena](System-Athena.md)
-- [Digipaws](Digipaws.md) — KidsSafe wellness
-- [Reef](Reef.md) — unpackaged
-
-### 🛠️ Utilities
-- [Launchpad](Launchpad.md)
+- [Fossify Contacts](Fossify-Contacts.md)
+- [Photo Widget](Photo-Widget.md)
 - [SpeakThat](SpeakThat.md)
+- [System Athena](System-Athena.md)
+- [Digipaws](Digipaws.md)
+- [FMD](FMD.md)
+- [Sunup](Sunup.md)
+- [Local NLP Backend](Local-NLP-Backend.md)
+- [Snes9x EX+](Snes9x-EX-Plus.md)
+- [Heartwood](Heartwood.md)
+- [Screen Time](Screen-Time.md)
+- [Circle to Search](Circle-to-Search.md)
 
-## 🚀 Quick Links
+## Other packaged apps
 
-- [Add New App](Adding-New-Apps.md)
-- [Build Integration](Build-Integration.md)
-- [Troubleshooting](Android-Build-System.md#troubleshooting)
+- [BMobile OHUB](Ohub.md)
+- [BMobile OHUB (parent safety)](../ohub/wiki/BMobile-OHub-Parent-Safety.md)
 
----
+## Not packaged
 
-*Generated: January 2026*
+- [Reef](Reef.md)
+- [Launchpad](Launchpad.md)

@@ -4,7 +4,7 @@
 Ambient Music is a prebuilt Android application that provides ambient music playback functionality.
 
 ## Version
-v3.3.2
+5.0.3-523fd8b (`amusic/Ambient-Music-v5.0.3.apk`). An older 5.0.2 APK is also in the folder and is not the one Soong installs. The previous wiki line “v3.3.2” does not match either file.
 
 ## Package Details
 - APK File: `Ambient-Music-v3.3.2.apk`

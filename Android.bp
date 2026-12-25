@@ -2,7 +2,7 @@
 
 android_app_import {
     name: "AmbientMusic",
-    apk: "amusic/Ambient-Music-v5.0.2.apk",
+    apk: "amusic/Ambient-Music-v5.0.3.apk",
     presigned: true,
     preprocessed: true,
     dex_preopt: {
@@ -41,7 +41,7 @@ android_app_import {
 
 android_app_import {
     name: "PhotoWidget",
-    apk: "photo/com.fibelatti.photowidget-v1.44.3-1440300-release.apk",
+    apk: "photo/com.fibelatti.photowidget-v1.47.1-1470100-release.apk",
     presigned: true,
     preprocessed: true,
     dex_preopt: {
@@ -118,7 +118,7 @@ android_app_import {
 // https://f-droid.org/en/packages/org.unifiedpush.distributor.sunup/
 android_app_import {
     name: "Sunup",
-    apk: "sunup/org.unifiedpush.distributor.sunup_22.apk",
+    apk: "sunup/org.unifiedpush.distributor.sunup_24.apk",
     presigned: true,
     preprocessed: true,
     dex_preopt: {

@@ -119,18 +119,13 @@ Add the new app to the overview table in `wiki/Home.md`:
 
 ## Step 5: Test the Build
 
-### Build Commands
+Do not delete `out/`. When you choose to compile, build the module:
 
 ```bash
-# Clean previous build
-make clean
-
-# Build with new app
-make -j$(nproc)
-
-# Or build specific module
-make YourApp
+m CircleToSearch
 ```
+
+`YourApp` in that command is the `name` from `Android.bp`. A full image rebuild is a separate decision.
 
 ### Verify Installation
 

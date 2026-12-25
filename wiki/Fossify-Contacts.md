@@ -4,12 +4,14 @@
 Fossify Contacts is a privacy-focused, open-source contacts management application.
 
 ## Version
-9 (Fossify)
+1.6.0 (versionCode 13). The old “v9” line was the versionCode of an APK name that is not what `Android.bp` installs (`contacts/org.fossify.contacts_latest.apk`).
 
 ## Package Details
-- APK File: `org.fossify.contacts_9.apk`
+- APK File: `contacts/org.fossify.contacts_latest.apk`
+- Package: `org.fossify.contacts`
 - Module Name: `FossifyContacts`
 - Build Type: Prebuilt APK import
+- Replaces the AOSP Contacts app (`overrides`)
 
 ## Build Configuration
 - Presigned: true (APK is already signed)

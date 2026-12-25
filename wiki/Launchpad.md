@@ -1,5 +1,7 @@
 # Launchpad
 
+**Not on the image.** `Android.bp` has no `Launchpad` module and `config.mk` does not list it. The details below describe an older import and are kept so the old filename is not mistaken for a current package.
+
 ## Description
 Launchpad is an application launcher and app drawer for Android devices.
 

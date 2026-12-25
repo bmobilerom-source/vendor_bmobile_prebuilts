@@ -4,10 +4,11 @@
 SpeakThat is a text-to-speech and speech-related utility application for Android.
 
 ## Version
-Not specified in APK filename
+1.9.0 (versionCode 61), label SpeakThat!
 
 ## Package Details
-- APK File: `SpeakThat.apk`
+- APK File: `speakthat/SpeakThat.apk`
+- Package: `com.micoyc.speakthat`
 - Module Name: `SpeakThat`
 - Build Type: Prebuilt APK import
 

@@ -4,10 +4,11 @@
 System Athena is a system information and diagnostic utility application for Android devices.
 
 ## Version
-Not specified in APK filename
+2.0.3 (versionCode 17), label Athena
 
 ## Package Details
-- APK File: `athena.apk`
+- APK File: `systemAthena/athena.apk`
+- Package: `dev.sebaubuntu.athena`
 - Module Name: `SystemAthena`
 - Build Type: Prebuilt APK import
 

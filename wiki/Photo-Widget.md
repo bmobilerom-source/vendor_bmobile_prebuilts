@@ -4,11 +4,13 @@
 Photo Widget is a home screen widget application for displaying photos and images on Android devices.
 
 ## Version
-v1.32.3 (Build 1320300)
+
+1.47.1 (`photo/com.fibelatti.photowidget-v1.47.1-1470100-release.apk`). A 1.44.3 APK sits beside it and is not referenced by `Android.bp`.
 
 ## Package Details
-- APK File: `com.fibelatti.photowidget-v1.32.3-1320300-release.apk`
+- APK File: `photo/com.fibelatti.photowidget-v1.47.1-1470100-release.apk`
 - Module Name: `PhotoWidget`
+- Package: `com.fibelatti.photowidget`
 - Build Type: Prebuilt APK import
 
 ## Build Configuration

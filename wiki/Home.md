@@ -1,53 +1,38 @@
 # Bmobile Prebuilt Apps Wiki
 
-Welcome to the Bmobile Prebuilt Apps documentation. This wiki contains information about all prebuilt applications included in the Bmobile vendor build.
+What `vendor/bmobile/prebuilts/config.mk` actually installs. Versions were read from those APKs on 2026-09-27. Older pages that still say Ambient Music 3.3.2, Contacts “v9”, or Photo Widget 1.32.3 are stale; this table is the one to trust.
 
-## Apps Overview
+## Packaged
 
-| App | Version | Category | Description |
-|-----|---------|----------|-------------|
-| [Ambient Music](Ambient-Music.md) | v3.3.2 | Multimedia | Ambient music player |
-| [CalculatorYou](CalculatorYou.md) | v3.1.2 | Utilities | Advanced calculator |
-| [Fossify Contacts](Fossify-Contacts.md) | v9 | Productivity | Privacy-focused contacts manager |
-| [Digipaws](Digipaws.md) | v23 | Wellness | KidsSafe screen time / wellness (active) |
-| [Reef](Reef.md) | v4.3.0 | Wellness | Unpackaged — CE RescueParty; APK retained |
-| [Launchpad](Launchpad.md) | v764 | Utilities | App launcher |
-| [Photo Widget](Photo-Widget.md) | v1.32.3 | Multimedia | Photo display widget |
-| [SpeakThat](SpeakThat.md) | N/A | Utilities | Text-to-speech utility |
-| [System Athena](System-Athena.md) | N/A | System | System information tool |
+| App | Version | Package |
+| --- | --- | --- |
+| [Ambient Music](Ambient-Music.md) | 5.0.3-523fd8b | `com.sourajitk.ambient_music` |
+| [CalculatorYou](CalculatorYou.md) | 3.1.2 | `com.marktka.calculatorYou` |
+| [Fossify Contacts](Fossify-Contacts.md) | 1.6.0 | `org.fossify.contacts` |
+| [Digipaws](Digipaws.md) | 2.3-alpha-lite | `nethical.digipaws` |
+| [Photo Widget](Photo-Widget.md) | 1.47.1 | `com.fibelatti.photowidget` |
+| [SpeakThat](SpeakThat.md) | 1.9.0 | `com.micoyc.speakthat` |
+| [System Athena](System-Athena.md) | 2.0.3 | `dev.sebaubuntu.athena` |
+| [FMD](FMD.md) | 0.16.2 | `de.nulide.findmydevice` |
+| [Sunup](Sunup.md) | 1.3.3 | `org.unifiedpush.distributor.sunup` |
+| [Local NLP Backend](Local-NLP-Backend.md) | 1.2.15 | `helium314.localbackend` |
+| [Snes9x EX+](Snes9x-EX-Plus.md) | 1.5.85 | `com.explusalpha.Snes9xPlus` |
+| [Heartwood](Heartwood.md) | 1.0.0 | `dev.easonhuang.heartwood` |
+| [Screen Time](Screen-Time.md) | 1.4.1 | `com.atharok.screentime` |
+| [Circle to Search](Circle-to-Search.md) | 0.5 (72) | `com.akslabs.circletosearch` |
 
-## Build System
+## Not packaged
 
-- **[Android.bp Configuration](Android-Build-System.md)** - How to configure prebuilt apps in Android build system
-- **[Adding New Apps](Adding-New-Apps.md)** - Tutorial for adding new prebuilt applications
-- **[Build Integration](Build-Integration.md)** - How to integrate with your ROM build
+| App | Why |
+| --- | --- |
+| [Reef](Reef.md) | CE prefs RescueParty. APK kept, not in `PRODUCT_PACKAGES` |
+| [Launchpad](Launchpad.md) | No Soong module |
+| Zenith, Braincup | Commented out in `config.mk` for size |
 
-## Categories
+## Build system
 
-### Multimedia Apps
-- [Ambient Music](Ambient-Music.md) - Ambient music playback
-- [Photo Widget](Photo-Widget.md) - Photo display widgets
+- [Android.bp](Android-Build-System.md)
+- [Adding new apps](Adding-New-Apps.md)
+- [Build integration](Build-Integration.md)
 
-### Productivity Apps
-- [Fossify Contacts](Fossify-Contacts.md) - Contact management
-- [CalculatorYou](CalculatorYou.md) - Advanced calculations
-
-### System Apps
-- [System Athena](System-Athena.md) - System diagnostics
-- [Digipaws](Digipaws.md) - KidsSafe screen time / wellness (**in PRODUCT_PACKAGES**)
-- [Reef](Reef.md) - Unpackaged (CE prefs RescueParty); APK retained
-
-### Utility Apps
-- [Launchpad](Launchpad.md) - App launcher
-- [SpeakThat](SpeakThat.md) - Text-to-speech
-
-## Contributing
-
-To contribute to this documentation:
-1. Follow the [Adding New Apps](Adding-New-Apps.md) tutorial
-2. Update the app documentation following the template
-3. Test your changes in a build
-
----
-
-*Last updated: January 2026*
+Full ROM app list: [docs/website/included-apps.md](../../../../docs/website/included-apps.md)
