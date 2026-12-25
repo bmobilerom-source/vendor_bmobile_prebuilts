@@ -25,3 +25,6 @@ PRODUCT_PACKAGES += \
 #    Zenith \   # dropped: 10.71 MiB (DigiPaws covers screen-time)
 #    Braincup \ # dropped: 8.54 MiB
 #    Reef \
+
+# Branding Studio ROM apps page: drop unchecked packages from this makefile's list.
+-include vendor/branding/filter-packages.mk
