@@ -75,7 +75,7 @@ android_app_import {
     privileged: false,
 }
 
-// Zenith — digital wellbeing / app shielding (GPLv3)
+// Zenith — NOT in PRODUCT_PACKAGES (10.71 MiB). DigiPaws covers screen-time.
 // https://github.com/1372Slash/Zenith/releases
 android_app_import {
     name: "Zenith",
@@ -89,6 +89,7 @@ android_app_import {
     privileged: false,
 }
 
+// Braincup — NOT in PRODUCT_PACKAGES (8.53 MiB).
 android_app_import {
     name: "Braincup",
     apk: "braincup/com.inspiredandroid.braincup_latest.apk",
@@ -175,6 +176,55 @@ android_app_import {
     apk: "digipaws/nethical.digipaws_23.apk",
     presigned: true,
     preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+    privileged: false,
+}
+
+// Heartwood — private read-only Health Connect viewer (GPL-3.0+)
+// https://f-droid.org/packages/dev.easonhuang.heartwood/
+// F-Droid 1.0.0 / versionCode 1 (universal ABI), 4.0 MiB
+// SHA256: e741f37d6fba62b23fb44acd9e5b179fa9f1e11e5d40a45a8e134693169b92be
+android_app_import {
+    name: "Heartwood",
+    apk: "heartwood/dev.easonhuang.heartwood_1.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+    privileged: false,
+}
+
+// Screen Time — FOSS device/app usage tracker (GPL-3.0+)
+// https://f-droid.org/packages/com.atharok.screentime/
+// F-Droid 1.4.1 / versionCode 13 (universal ABI), 2.4 MiB
+// SHA256: 84f52cd31cd7f9276e771a2334f28f029155f31bb011f84aa922515349951fc5
+android_app_import {
+    name: "ScreenTime",
+    apk: "screentime/com.atharok.screentime_13.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+    privileged: false,
+}
+
+// Circle to Search — on-device crop, offline OCR, multi-engine search (GPL-3.0-or-later)
+// https://f-droid.org/en/packages/com.akslabs.circletosearch/
+// F-Droid 0.5 / versionCode 72 is arm64-v8a only. targetSdk 36, minSdk 29.
+// JNI is compressed, so this is resigned with the testkey (same as Chrono / Arcane Chat).
+// SHA256 of the downloaded F-Droid APK, before Soong resigns it:
+// 73e0209baf69ba6d4dad8114256a523e5d231d3a08c1734ac67a0717e33142be
+android_app_import {
+    name: "CircleToSearch",
+    apk: "circletosearch/com.akslabs.circletosearch_72.apk",
+    certificate: "testkey",
     dex_preopt: {
         enabled: false,
     },

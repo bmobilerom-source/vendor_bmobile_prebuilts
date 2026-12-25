@@ -6,7 +6,7 @@ DigiPaws is a digital wellness and parental-oriented screen-time app for Android
 
 ## Version
 
-23 (`2.3-alpha-lite`)
+2.3-alpha-lite (versionCode 23)
 
 ## Package Details
 

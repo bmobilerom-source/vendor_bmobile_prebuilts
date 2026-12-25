@@ -14,11 +14,14 @@ PRODUCT_PACKAGES += \
     PhotoWidget \
     SpeakThat \
     SystemAthena \
-    Zenith \
     Digipaws \
-    Braincup \
+    Heartwood \
+    ScreenTime \
+    CircleToSearch \
     FMD \
     Sunup \
     LocalNLPBackend \
     Snes9xEXPlus
+#    Zenith \   # dropped: 10.71 MiB (DigiPaws covers screen-time)
+#    Braincup \ # dropped: 8.54 MiB
 #    Reef \
